@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artículos · GLOBAL</title>
+<meta name="description" content="Busca en todo el archivo de la revista GLOBAL por texto, fecha, sección y autor.">
+
+<!-- Adobe Fonts: Adobe Caslon Pro (títulos) y Niveau Grotesk (cuerpo) -->
+<link rel="stylesheet" href="https://use.typekit.net/tcf6llg.css">
+<!-- Respaldo si el kit no carga -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+
+<!-- Portales Funglode -->
+<nav class="portales" aria-label="Portales Funglode">
+  <div class="contenedor portales__interior">
+    <div class="portales__grupo">
+      <a href="https://revistaglobal.org" target="_blank" rel="noopener">Revista Global</a>
+      <a href="http://editorialfunglode.com/" target="_blank" rel="noopener">Publicaciones</a>
+      <a href="https://bibliotecajuanbosch.org/" target="_blank" rel="noopener">Biblioteca</a>
+      <a href="https://diccionario.funglode.org/" target="_blank" rel="noopener">Diccionario</a>
+      <a href="https://www.globalfoundationdd.org/" target="_blank" rel="noopener">GFDD</a>
+      <a href="https://funglodefrance.org/" target="_blank" rel="noopener">Funglode France</a>
+      <a href="https://xn--espaa-rta.funglode.org/" target="_blank" rel="noopener">Funglode España</a>
+      <a href="http://rd2044.org/" target="_blank" rel="noopener">RD2044</a>
+    </div>
+    <div class="portales__acciones">
+    <details class="idiomas">
+      <summary class="idiomas__boton">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+        <span>Mi cuenta</span>
+        <svg class="idiomas__flecha" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3h10L6 10z" fill="currentColor"/></svg>
+      </summary>
+      <ul class="idiomas__lista">
+        <li><a href="#">Iniciar sesión</a></li>
+        <li><a href="#">Crear cuenta</a></li>
+      </ul>
+    </details>
+    <details class="idiomas">
+      <summary class="idiomas__boton">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+        <span>Idiomas</span>
+        <svg class="idiomas__flecha" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3h10L6 10z" fill="currentColor"/></svg>
+      </summary>
+      <ul class="idiomas__lista">
+        <li><a href="#" aria-current="true">Español</a></li>
+        <li><a href="#">English</a></li>
+        <li><a href="#">Français</a></li>
+      </ul>
+    </details>
+    </div>
+  </div>
+</nav>
+
+<!-- Cabecera -->
+<header class="cabecera">
+  <div class="contenedor cabecera__interior">
+    <a href="index.html" class="cabecera__logo" aria-label="GLOBAL, inicio"><img src="img/logo/logo-global.svg" alt="GLOBAL"></a>
+    <nav class="menu" aria-label="Principal">
+      <a href="numeros.html">Revistas</a>
+      <a href="buscador-avanzado.html">Artículos</a>
+      <a href="videos.html">Videos</a>
+      <a href="autores.html">Autores</a>
+      <a href="#">Acerca de</a>
+    </nav>
+    <form class="buscador" role="search" action="#">
+      <label for="q" class="solo-lectores">Buscar en GLOBAL</label>
+      <input id="q" type="search" placeholder="Buscar artículos, autores, temas">
+      <button type="submit" aria-label="Buscar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      </button>
+    </form>
+  </div>
+</header>
+
+<main>
+
+<main>
+<!-- Cabecera del buscador -->
+<section class="buscador-cab">
+  <div class="contenedor buscador-cab__interior">
+    <div class="buscador-cab__texto">
+      <h1 class="buscador-cab__titulo">Artículos</h1>
+      <p class="buscador-cab__bajada">Explora el archivo de GLOBAL: ensayo, historia, política, cultura, entrevistas y más.</p>
+      <div class="buscador-cab__pestanas" role="tablist" aria-label="Tipo de contenido">
+        <a href="numeros.html" class="chip" role="tab">Revistas</a>
+        <a href="buscador-avanzado.html" class="chip chip--activo" role="tab" aria-selected="true">Artículos</a>
+        <a href="videos.html" class="chip" role="tab">Videos</a>
+        <a href="autores.html" class="chip" role="tab">Autores</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Filtros y resultados -->
+<section class="contenedor listin">
+  <form class="filtros" id="panel-filtros">
+    <div class="filtros__grid">
+      <div class="filtro"><label for="f-texto">Buscar artículos</label><div class="campo campo--buscar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="f-texto" type="search"></div></div>
+      <div class="filtro"><label for="f-fecha">Fecha de publicación</label><div class="campo campo--select"><select id="f-fecha"><option>- Cualquiera -</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option></select></div></div>
+      <div class="filtro"><label for="f-seccion">Categoría</label><div class="campo campo--select"><select id="f-seccion"><option>- Todas -</option><option>Social</option><option>Historia</option><option>Literatura</option><option>Política</option><option>Cultura</option><option>Análisis</option><option>Arte</option><option>Economía</option></select></div></div>
+      <div class="filtro"><label for="f-orden">Ordenar por</label><div class="campo campo--select"><select id="f-orden"><option>Fecha de publicación</option><option>Título</option><option>Autor</option></select></div></div>
+    </div>
+    <button type="submit" class="boton-negro">Filtrar artículos</button>
+  </form>
+
+  <p class="listin__conteo">Mostrando 1 – 12 de 1.234 resultados</p>
+  <div class="resultados">
+      <article class="resultado">
+        <a href="#" class="resultado__img"><img src="https://revistaglobal.org/wp-content/uploads/2026/11/g108-apoyo-social-tea.jpg" alt="" loading="lazy"></a>
+        <h3 class="resultado__titulo"><a href="#">Apoyo social y trastorno del espectro autista en la República Dominicana: desafíos en la implementación de la Ley 34-23</a></h3>
+        <p class="resultado__extracto">Resumen de ejemplo: aquí irá el extracto del artículo que se muestra en el listado, en dos o tres líneas.</p>
+        <div class="resultado__meta"><span>24 de noviembre de 2026</span><span class="resultado__punto" aria-hidden="true"></span><a href="#">Teresa Rojas Lozano</a></div>
+      </article>
+      <article class="resultado">
+        <a href="#" class="resultado__img"><img src="https://revistaglobal.org/wp-content/uploads/2026/11/g108-ni-uno-mas-exclusion-infantil.jpg" alt="" loading="lazy"></a>
+        <h3 class="resultado__titulo"><a href="#">Ni uno más: la arquitectura invisible de la exclusión infantil en América Latina y el Caribe</a></h3>
+        <p class="resultado__extracto">Resumen de ejemplo: aquí irá el extracto del artículo que se muestra en el listado, en dos o tres líneas.</p>
+        <div class="resultado__meta"><span>24 de noviembre de 2026</span><span class="resultado__punto" aria-hidden="true"></span><a href="#">Fénix Nikaurys Arias</a></div>
+      </article>
+      <article class="resultado">
+        <a href="#" class="resultado__img"><img src="https://revistaglobal.org/wp-content/uploads/2026/11/g108-divergencias-rd-haiti.jpg" alt="" loading="lazy"></a>
+        <h3 class="resultado__titulo"><a href="#">El origen de las divergencias económicas y políticas entre la República Dominicana y la República de Haití</a></h3>
+        <p class="resultado__extracto">Resumen de ejemplo: aquí irá el extracto del artículo que se muestra en el listado, en dos o tres líneas.</p>
+        <div class="resultado__meta"><span>24 de noviembre de 2026</span><span class="resultado__punto" aria-hidden="true"></span><a href="#">Marcos Enrique Romero Tejada</a></div>
+      </article>
+      <article class="resultado">
+        <a href="#" class="resultado__img"><img src="https://revistaglobal.org/wp-content/uploads/2026/11/g108-julia-alvarez.jpg" alt="" loading="lazy"></a>
+        <h3 class="resultado__titulo"><a href="#">Julia Álvarez: un íntimo retrato que explora su identidad</a></h3>
+        <p class="resultado__extracto">Resumen de ejemplo: aquí irá el extracto del artículo que se muestra en el listado, en dos o tres líneas.</p>
+        <div class="resultado__meta"><span>24 de noviembre de 2026</span><span class="resultado__punto" aria-hidden="true"></span><a href="#">Tita Hasbún</a></div>
+      </article>
+      <article class="resultado">
+        <a href="#" class="resultado__img"><img src="https://revistaglobal.org/wp-content/uploads/2026/11/g108-orden-diplomacia-futuro.jpg" alt="" loading="lazy"></a>
+        <h3 class="resultado__titulo"><a href="#">El orden que se rompe y la diplomacia del futuro</a></h3>
+        <p class="resultado__extracto">Resumen de ejemplo: aquí irá el extracto del artículo que se muestra en el listado, en dos o tres líneas.</p>
+        <div class="resultado__meta"><span>24 de noviembre de 2026</span><span class="resultado__punto" aria-hidden="true"></span><a href="#">Josué Fiallo</a></div>
+      </article>
+      <article class="resultado">
+        <a href="#" class="resultado__img"><img src="https://revistaglobal.org/wp-content/uploads/2026/11/g108-autismo-gobernanza-sanitaria.jpg" alt="" loading="lazy"></a>
+        <h3 class="resultado__titulo"><a href="#">Autismo y gobernanza sanitaria en la República Dominicana</a></h3>
+        <p class="resultado__extracto">Resumen de ejemplo: aquí irá el extracto del artículo que se muestra en el listado, en dos o tres líneas.</p>
+        <div class="resultado__meta"><span>24 de noviembre de 2026</span><span class="resultado__punto" aria-hidden="true"></span><a href="#">Esperanza Benítez</a></div>
+      </article>
+      <article class="resultado">
+        <a href="#" class="resultado__img"><img src="https://revistaglobal.org/wp-content/uploads/2026/11/g108-werner-herzog.jpg" alt="" loading="lazy"></a>
+        <h3 class="resultado__titulo"><a href="#">Una panorámica volátil sobre la filmografía de Werner Herzog</a></h3>
+        <p class="resultado__extracto">Resumen de ejemplo: aquí irá el extracto del artículo que se muestra en el listado, en dos o tres líneas.</p>
+        <div class="resultado__meta"><span>24 de noviembre de 2026</span><span class="resultado__punto" aria-hidden="true"></span><a href="#">Carlos Castro</a></div>
+      </article>
+      <article class="resultado">
+        <a href="#" class="resultado__img"><img src="https://revistaglobal.org/wp-content/uploads/2026/05/feminicidio-scaled.jpg" alt="" loading="lazy"></a>
+        <h3 class="resultado__titulo"><a href="#">Feminicidio: violencia que marca generaciones</a></h3>
+        <p class="resultado__extracto">Resumen de ejemplo: aquí irá el extracto del artículo que se muestra en el listado, en dos o tres líneas.</p>
+        <div class="resultado__meta"><span>27 de mayo de 2026</span><span class="resultado__punto" aria-hidden="true"></span><a href="#">Soraya Lara</a></div>
+      </article>
+      <article class="resultado">
+        <a href="#" class="resultado__img"><img src="https://revistaglobal.org/wp-content/uploads/2026/05/imagen-cac-jose-rafael-lantigua-980x1024-b5a2c720-copy-scaled.jpg" alt="" loading="lazy"></a>
+        <h3 class="resultado__titulo"><a href="#">Historia de una amistad extendida entre el Caribe y el Plata</a></h3>
+        <p class="resultado__extracto">Resumen de ejemplo: aquí irá el extracto del artículo que se muestra en el listado, en dos o tres líneas.</p>
+        <div class="resultado__meta"><span>27 de mayo de 2026</span><span class="resultado__punto" aria-hidden="true"></span><a href="#">Carlos María Romero Sosa</a></div>
+      </article>
+      <article class="resultado">
+        <a href="#" class="resultado__img"><img src="https://revistaglobal.org/wp-content/uploads/2026/05/Jeannette-Miller-2-scaled.jpg" alt="" loading="lazy"></a>
+        <h3 class="resultado__titulo"><a href="#">Historia de la crítica de arte en la República Dominicana: una mirada crítica y analítica</a></h3>
+        <p class="resultado__extracto">Resumen de ejemplo: aquí irá el extracto del artículo que se muestra en el listado, en dos o tres líneas.</p>
+        <div class="resultado__meta"><span>27 de mayo de 2026</span><span class="resultado__punto" aria-hidden="true"></span><a href="#">Plinio Chahín</a></div>
+      </article>
+      <article class="resultado">
+        <a href="#" class="resultado__img"><img src="https://revistaglobal.org/wp-content/uploads/2026/05/4132551331_4991241b5a_4k-scaled.jpg" alt="" loading="lazy"></a>
+        <h3 class="resultado__titulo"><a href="#">Lutero y Vitoria: fundamentos de la civilización occidental</a></h3>
+        <p class="resultado__extracto">Resumen de ejemplo: aquí irá el extracto del artículo que se muestra en el listado, en dos o tres líneas.</p>
+        <div class="resultado__meta"><span>27 de mayo de 2026</span><span class="resultado__punto" aria-hidden="true"></span><a href="#">Fernando I. Ferrán</a></div>
+      </article>
+      <article class="resultado">
+        <a href="#" class="resultado__img"><img src="img/articulos/frank-baez.jpg" alt="" loading="lazy"></a>
+        <h3 class="resultado__titulo"><a href="#">Un profeta dominicano</a></h3>
+        <p class="resultado__extracto">Resumen de ejemplo: aquí irá el extracto del artículo que se muestra en el listado, en dos o tres líneas.</p>
+        <div class="resultado__meta"><span>3 de febrero de 2026</span><span class="resultado__punto" aria-hidden="true"></span><a href="#">Frank Báez</a></div>
+      </article>
+  </div>
+
+  <nav class="paginacion" aria-label="Paginación">
+    <a href="#" class="paginacion__activa" aria-current="page">1</a>
+    <a href="#">2</a><a href="#">3</a><a href="#">4</a>
+    <span aria-hidden="true">…</span>
+    <a href="#" class="paginacion__texto">Siguiente</a>
+    <a href="#" class="paginacion__texto">Última</a>
+  </nav>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie__interior">
+    <div class="pie__marca">
+      <a href="#" aria-label="GLOBAL, inicio"><img src="img/logo/logo-global.svg" alt="GLOBAL"></a>
+    </div>
+    <div class="pie__col pie__contacto">
+      <p>Capitán Eugenio de Marchena 26,<br>La Esperilla, Santo Domingo</p>
+      <p>809-685-9966 ext. 2809</p>
+      <a href="mailto:mercadeo@editorialfunglode.org">Contáctanos</a>
+    </div>
+    <nav class="pie__col pie__col--linea pie__enlaces" aria-label="Pie de página">
+      <a href="numeros.html">Revistas</a>
+      <a href="#">Autores</a>
+      <a href="#">Consejo editorial</a>
+      <a href="#">Suscripción</a>
+      <a href="#">Acerca de</a>
+    </nav>
+    <div class="pie__col pie__col--linea pie__sociales">
+      <div class="pie__titulo">Síguenos</div>
+      <div class="pie__iconos">
+        <a href="#" aria-label="Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.3C16.7 2.3 15.7 2.2 14.6 2.2 12.2 2.2 10.5 3.7 10.5 6.4V8H8v3.3h2.5V21H14v-9.7h2.6L17 8z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-3.3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a>
+        <a href="#" aria-label="X"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.3l-4.9-6.4L5.2 21H2.1l7.2-8.3L1.7 3h6.4l4.4 5.9zm-1.1 16.2h1.7L7.1 4.7H5.3z"/></svg></a>
+      </div>
+      <div class="pie__nota">Revista de la Fundación Global Democracia y Desarrollo y Editorial Funglode. ISSN 1813-3991.</div>
+    </div>
+  </div>
+  <div class="contenedor pie__legal">© 2026 Revista GLOBAL · Funglode</div>
+</footer>
+
+</body>
+</html>
